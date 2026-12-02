@@ -29,23 +29,23 @@ I design, build and look after business websites for SMEs, schools, law firms an
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://irvandani.pages.dev/projects/robbani/"><img src="https://irvandani.pages.dev/og/projects/robbani/robbani-01-featured.jpg" alt="Sekolah Robbani website" width="100%"></a>
+<p><b><a href="https://irvandani.pages.dev/projects/robbani/">Sekolah Robbani</a></b> · School Website<br>
+School website for SIT Robbani Banjarbaru and its seven units, built with WordPress &amp; Elementor Pro. Load time 7s → 1.8s, organic traffic +42% in 2 months.
+</p>
+</td>
+<td width="50%" valign="top">
 <a href="https://irvandani.pages.dev/projects/sa-advocates/"><img src="https://irvandani.pages.dev/og/projects/sa-advocates/sa-advocates-01-featured.jpg" alt="SA Advocates website" width="100%"></a>
 <p><b><a href="https://irvandani.pages.dev/projects/sa-advocates/">SA Advocates</a></b> · Law Firm Website<br>
 Law firm website for Sahertian &amp; Associates in Jakarta, built with WordPress, Elementor Pro &amp; Rank Math SEO: eight practice area pages and a consultation form.
 </p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://irvandani.pages.dev/projects/borneo-media/"><img src="https://irvandani.pages.dev/og/projects/borneo-media/borneo-media-01-featured.jpg" alt="Borneo Media website" width="100%"></a>
 <p><b><a href="https://irvandani.pages.dev/projects/borneo-media/">Borneo Media</a></b> · Digital Studio Website<br>
 Website for Borneo Media, a hyperlocal digital studio in South Kalimantan, built with WordPress &amp; Elementor Pro around six services, case studies and its team.
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://irvandani.pages.dev/projects/robbani/"><img src="https://irvandani.pages.dev/og/projects/robbani/robbani-01-featured.jpg" alt="Sekolah Robbani website" width="100%"></a>
-<p><b><a href="https://irvandani.pages.dev/projects/robbani/">Sekolah Robbani</a></b> · School Website<br>
-School website for SIT Robbani Banjarbaru and its seven units, built with WordPress &amp; Elementor Pro. Load time 7s → 1.8s, organic traffic +42% in 2 months.
 </p>
 </td>
 <td width="50%" valign="top">
